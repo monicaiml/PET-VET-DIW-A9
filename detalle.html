@@ -1,0 +1,157 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de cliente - PET-VET</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/checker.js" defer></script>
+</head>
+<body>
+
+    <div class="detail">
+
+        <!-- Cabecera superior -->
+        <header class="detail__topbar">
+            <a class="detail__brand" href="index.html" aria-label="PET-VET, inicio">
+                <span class="detail__logo" aria-hidden="true">
+                    <span class="detail__paw">
+                        <span class="detail__toe detail__toe--one"></span>
+                        <span class="detail__toe detail__toe--two"></span>
+                        <span class="detail__toe detail__toe--three"></span>
+                        <span class="detail__toe detail__toe--four"></span>
+                        <span class="detail__pad"></span>
+                    </span>
+                </span>
+            </a>
+
+            <div class="detail__actions">
+                <button class="detail__notifications" aria-label="Notificaciones">
+                    ♧
+                </button>
+
+                <div class="detail__profile">
+                    <span class="detail__profile-avatar">M</span>
+                    <span class="detail__profile-name">Mónica</span>
+                    <span class="detail__profile-arrow">⌄</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Menú lateral -->
+        <aside class="detail__sidebar">
+            <nav class="detail__navigation" aria-label="Menú principal">
+                <a class="detail__nav-item" href="#">Inicio</a>
+                <a class="detail__nav-item detail__nav-item--active" href="listado.html">Clientes</a>
+                <a class="detail__nav-item" href="#">Animales</a>
+                <a class="detail__nav-item" href="#">Citas</a>
+                <a class="detail__nav-item" href="#">Veterinarios</a>
+                <a class="detail__nav-item" href="#">Facturas</a>
+                <a class="detail__nav-item" href="#">Ajustes</a>
+            </nav>
+        </aside>
+
+        <!-- Contenido principal -->
+        <main class="detail__main">
+
+            <nav class="detail__breadcrumb" aria-label="Ruta de navegación">
+                <a href="listado.html">Clientes</a>
+                <span aria-hidden="true">›</span>
+                <span>Ana García</span>
+            </nav>
+
+            <!-- Cabecera del cliente -->
+            <header class="detail__header">
+                <div class="detail__client">
+                    <div class="detail__avatar">AG</div>
+
+                    <div class="detail__client-info">
+                        <h1 class="detail__title">Ana García López</h1>
+                        <p class="detail__dni">DNI: 12345678A</p>
+                    </div>
+                </div>
+
+                <div class="detail__actions-buttons">
+                    <button class="detail__edit-button" type="button">
+                        Editar
+                    </button>
+
+                    <button class="detail__delete-button" type="button">
+                        Eliminar
+                    </button>
+                </div>
+            </header>
+
+            <!-- Datos de contacto -->
+            <section class="detail__contact" aria-labelledby="contact-title">
+                <h2 class="detail__section-title" id="contact-title">
+                    Datos de contacto
+                </h2>
+
+                <div class="detail__contact-grid">
+                    <div class="detail__contact-item">
+                        <span class="detail__contact-label">Teléfono</span>
+                        <p class="detail__phone">600 123 456</p>
+                    </div>
+
+                    <div class="detail__contact-item">
+                        <span class="detail__contact-label">Correo electrónico</span>
+                        <p class="detail__email">ana@email.com</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pestañas -->
+            <nav class="detail__tabs" aria-label="Secciones del cliente">
+                <a class="detail__tab detail__tab--active" href="#datos">
+                    Datos generales
+                </a>
+                <a class="detail__tab" href="#animales">
+                    Animales (2)
+                </a>
+                <a class="detail__tab" href="#historial">
+                    Historial
+                </a>
+                <a class="detail__tab" href="#facturas">
+                    Facturas
+                </a>
+            </nav>
+
+            <!-- Información general -->
+            <section class="detail__information" id="datos">
+                <h2 class="detail__section-title">
+                    Información general
+                </h2>
+
+                <div class="detail__information-grid">
+                    <div class="detail__information-item">
+                        <h3>Dirección</h3>
+                        <p>C/ Primavera, 12</p>
+                        <p>Madrid</p>
+                    </div>
+
+                    <div class="detail__information-item">
+                        <h3>Fecha de alta</h3>
+                        <p>12/03/2023</p>
+                    </div>
+                </div>
+
+                <div class="detail__notes">
+                    <h3>Notas</h3>
+                    <p>Cliente habitual. Muy amable.</p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Botón Checker -->
+        <button class="checker-button" id="checkerButton" type="button">
+            Checker: OFF
+        </button>
+
+    </div>
+
+</body>
+</html>

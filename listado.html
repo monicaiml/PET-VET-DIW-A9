@@ -1,0 +1,164 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado de clientes - PET-VET</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/checker.js" defer></script>
+</head>
+<body>
+
+    <div class="list">
+
+        <!-- Cabecera superior -->
+        <header class="list__topbar">
+            <a class="list__brand" href="index.html" aria-label="PET-VET, inicio">
+                <span class="list__logo" aria-hidden="true">
+                    <span class="list__paw">
+                        <span class="list__toe list__toe--one"></span>
+                        <span class="list__toe list__toe--two"></span>
+                        <span class="list__toe list__toe--three"></span>
+                        <span class="list__toe list__toe--four"></span>
+                        <span class="list__pad"></span>
+                    </span>
+                </span>
+            </a>
+
+            <div class="list__actions">
+                <button class="list__notifications" aria-label="Notificaciones">
+                    ♧
+                </button>
+
+                <div class="list__profile">
+                    <span class="list__profile-avatar">M</span>
+                    <span class="list__profile-name">Mónica</span>
+                    <span class="list__profile-arrow">⌄</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Menú lateral -->
+        <aside class="list__sidebar">
+            <nav class="list__navigation" aria-label="Menú principal">
+                <a class="list__nav-item" href="#">Inicio</a>
+                <a class="list__nav-item list__nav-item--active" href="listado.html">Clientes</a>
+                <a class="list__nav-item" href="#">Animales</a>
+                <a class="list__nav-item" href="#">Citas</a>
+                <a class="list__nav-item" href="#">Veterinarios</a>
+                <a class="list__nav-item" href="#">Facturas</a>
+                <a class="list__nav-item" href="#">Ajustes</a>
+            </nav>
+        </aside>
+
+        <!-- Contenido principal -->
+        <main class="list__main">
+
+            <header class="list__page-header">
+                <div class="list__heading">
+                    <h1 class="list__title">Clientes</h1>
+                    <p class="list__description">
+                        Gestiona la información de los clientes de la clínica.
+                    </p>
+                </div>
+
+                <button class="list__add-client" type="button">
+                    + Nuevo cliente
+                </button>
+            </header>
+
+            <!-- Panel de gestión -->
+            <section class="list__management" aria-label="Listado de clientes">
+
+                <div class="list__search-filters">
+                    <label class="list__search-label" for="search-client">
+                        Buscar clientes
+                    </label>
+
+                    <input
+                        class="list__search-input"
+                        type="search"
+                        id="search-client"
+                        placeholder="Buscar cliente..."
+                    >
+                </div>
+
+                <!-- Tabla de clientes -->
+                <div class="list__table-wrapper">
+                    <table class="list__table">
+                        <thead>
+                            <tr class="list__table-header">
+                                <th scope="col">Nombre</th>
+                                <th scope="col">Apellidos</th>
+                                <th scope="col">Teléfono</th>
+                                <th scope="col">Animales</th>
+                                <th scope="col">Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr class="list__table-row">
+                                <td>Ana</td>
+                                <td>García López</td>
+                                <td>600 123 456</td>
+                                <td>2</td>
+                                <td><a href="detalle.html">Ver detalle</a></td>
+                            </tr>
+
+                            <tr class="list__table-row">
+                                <td>Juan</td>
+                                <td>López Martínez</td>
+                                <td>611 234 567</td>
+                                <td>1</td>
+                                <td><a href="detalle.html">Ver detalle</a></td>
+                            </tr>
+
+                            <tr class="list__table-row">
+                                <td>Laura</td>
+                                <td>Sánchez Ruiz</td>
+                                <td>633 567 890</td>
+                                <td>3</td>
+                                <td><a href="detalle.html">Ver detalle</a></td>
+                            </tr>
+
+                            <tr class="list__table-row">
+                                <td>Carlos</td>
+                                <td>Pérez Gómez</td>
+                                <td>678 901 234</td>
+                                <td>1</td>
+                                <td><a href="detalle.html">Ver detalle</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Información y paginación -->
+                <footer class="list__pagination">
+                    <p class="list__record-count">
+                        Mostrando 4 clientes
+                    </p>
+
+                    <nav class="list__page-controls" aria-label="Paginación">
+                        <a href="#" aria-label="Página anterior">‹</a>
+                        <a class="list__page--active" href="#">1</a>
+                        <a href="#">2</a>
+                        <a href="#">3</a>
+                        <a href="#" aria-label="Página siguiente">›</a>
+                    </nav>
+                </footer>
+
+            </section>
+
+        </main>
+
+        <!-- Botón Checker -->
+        <button class="checker-button" id="checkerButton" type="button">
+            Checker: OFF
+        </button>
+
+    </div>
+
+</body>
+</html>
