@@ -1,26 +1,146 @@
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PET-VET - Gestión veterinaria</title>
+    <title>PET-VET | Gestión veterinaria</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F5F7F5;
+            color: #333;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #FFFFFF;
+            padding: 24px;
+            text-align: center;
+            border-bottom: 1px solid #E5EAE5;
+        }
+
+        .logo {
+            font-size: 42px;
+            color: #3F5F45;
+        }
+
+        h1 {
+            color: #3F5F45;
+            margin-top: 8px;
+        }
+
+        header p {
+            color: #777;
+            margin-top: 6px;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 60px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #3F5F45;
+            margin-bottom: 12px;
+        }
+
+        .intro {
+            color: #777;
+            margin-bottom: 35px;
+        }
+
+        .views {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            width: 280px;
+            text-decoration: none;
+            color: #333;
+            box-shadow: 0 3px 12px #0000000D;
+            border: 1px solid #E5EAE5;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card span {
+            font-size: 36px;
+        }
+
+        .card h3 {
+            color: #3F5F45;
+            margin: 15px 0 8px;
+        }
+
+        .card p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            color: #888;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                margin: 30px auto;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
 </head>
 <body>
     <header>
+        <div class="logo">🐾</div>
         <h1>PET-VET</h1>
         <p>Gestión de clínica veterinaria</p>
     </header>
 
     <main>
-        <h2>Vistas de la aplicación</h2>
+        <h2>Bienvenido a PET-VET</h2>
+        <p class="intro">Selecciona la vista a la que quieres acceder.</p>
 
-        <nav>
-            <ul>
-                <li><a href="listado.html">Listado de clientes</a></li>
-                <li><a href="detalle.html">Detalle de cliente</a></li>
-            </ul>
+        <nav class="views">
+            <a class="card" href="listado.html">
+                <span>📋</span>
+                <h3>Listado de clientes</h3>
+                <p>Consulta los clientes registrados en la clínica.</p>
+            </a>
+
+            <a class="card" href="detalle.html">
+                <span>👤</span>
+                <h3>Detalle de cliente</h3>
+                <p>Accede a la información de cada cliente.</p>
+            </a>
         </nav>
     </main>
+
+    <footer>
+        PET-VET · Clínica Veterinaria
+    </footer>
 </body>
 </html>
